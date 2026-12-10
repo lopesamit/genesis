@@ -7,9 +7,9 @@
     "bootstrap": "^4.1.3",
     "d3": "^5.7.0",
     "dotenv": "^6.2.0",
-    "firebase": "^5.7.3",
+    "firebase": "^8.10.1",
     "jquery": "^3.3.1",
-    "node-sass": "^4.11.0",
+    "node-sass": "npm:sass@1.77.8",
     "popper.js": "^1.14.4",
     "react": "^16.6.3",
     "react-dom": "^16.6.3",
@@ -30,5 +30,8 @@
     "not dead",
     "not ie <= 11",
     "not op_mini all"
-  ]
+  ],
+  "overrides": {
+    "fsevents": "1.2.13"
+  }
 }
